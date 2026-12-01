@@ -1,6 +1,6 @@
 # Forage United States
 
-> A free guide to wild food in the United States: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 86 dishes to cook with them.
+> A free guide to wild food in the United States: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 104 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -183,6 +183,30 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Black trumpet](https://eaten676.github.io/foragetheworld/us/plants/blacktrumpet/): Craterellus fallax / C. cornucopioides; Black trumpet, Horn of plenty. In season July to October.
 - [Shaggy mane](https://eaten676.github.io/foragetheworld/us/plants/shaggymane/): Coprinus comatus; Shaggy mane, Lawyer's wig. In season May to October.
 - [Chaga](https://eaten676.github.io/foragetheworld/us/plants/chaga/): Inonotus obliquus; Chaga. In season all year round.
+- [Common milkweed](https://eaten676.github.io/foragetheworld/us/plants/milkweed/): Asclepias syriaca; Common milkweed. In season May to August.
+- [Nodding onion](https://eaten676.github.io/foragetheworld/us/plants/noddingonion/): Allium cernuum; Nodding onion. In season May to August.
+- [Wild chives](https://eaten676.github.io/foragetheworld/us/plants/wildchives/): Allium schoenoprasum; Wild chives. In season May to July.
+- [Pin cherry](https://eaten676.github.io/foragetheworld/us/plants/pincherry/): Prunus pensylvanica; Pin cherry, Fire cherry. In season July to August.
+- [Red huckleberry](https://eaten676.github.io/foragetheworld/us/plants/redhuckleberry/): Vaccinium parvifolium; Red huckleberry. In season June to August.
+- [White pine needles](https://eaten676.github.io/foragetheworld/us/plants/whitepine/): Pinus strobus; Eastern white pine. In season all year round.
+- [Anise hyssop](https://eaten676.github.io/foragetheworld/us/plants/anisehyssop/): Agastache foeniculum; Anise hyssop. In season June to September.
+- [Sea sandwort](https://eaten676.github.io/foragetheworld/us/plants/seasandwort/): Honckenya peploides; Sea sandwort, Beach greens. In season May to August.
+- [Roseroot](https://eaten676.github.io/foragetheworld/us/plants/roseroot/): Rhodiola rosea; Roseroot. In season May to July.
+- [Pine mushroom](https://eaten676.github.io/foragetheworld/us/plants/matsutake/): Tricholoma murrillianum / T. magnivelare; American matsutake, Pine mushroom. In season September to November.
+- [Lobster mushroom](https://eaten676.github.io/foragetheworld/us/plants/lobster/): Hypomyces lactifluorum; Lobster mushroom. In season July to October.
+- [Periwinkles](https://eaten676.github.io/foragetheworld/us/plants/periwinkle/): Littorina littorea; Common periwinkle. In season all year round.
+- [Razor clams](https://eaten676.github.io/foragetheworld/us/plants/razorclam/): Siliqua patula; Pacific razor clam. In season March to December.
+- [Rowan berries](https://eaten676.github.io/foragetheworld/us/plants/rowan/): Sorbus americana / S. aucuparia; American mountain ash. In season August to November.
+- [Wild fennel](https://eaten676.github.io/foragetheworld/us/plants/wildfennel/): Foeniculum vulgare; Wild fennel (invasive). In season March to September.
+- [Nasturtium](https://eaten676.github.io/foragetheworld/us/plants/nasturtium/): Tropaeolum majus; Nasturtium (garden escape). In season all year round.
+- [Three-cornered leek](https://eaten676.github.io/foragetheworld/us/plants/threecorner/): Allium triquetrum; Three-cornered leek (invasive). In season January to May.
+- [Feral olive](https://eaten676.github.io/foragetheworld/us/plants/olive/): Olea europaea; Feral olive. In season October to December.
+- [Cauliflower fungus](https://eaten676.github.io/foragetheworld/us/plants/cauliflowerfungus/): Sparassis radicata / S. spathulata; Cauliflower mushroom. In season August to November.
+- [Yaupon holly](https://eaten676.github.io/foragetheworld/us/plants/yaupon/): Ilex vomitoria; Yaupon, Cassina. In season all year round.
+- [Lemonade berry](https://eaten676.github.io/foragetheworld/us/plants/lemonadeberry/): Rhus integrifolia; Lemonade berry, Lemonade sumac. In season May to August.
+- [Osoberry](https://eaten676.github.io/foragetheworld/us/plants/osoberry/): Oemleria cerasiformis; Osoberry, Indian plum. In season May to June.
+- [Black haw](https://eaten676.github.io/foragetheworld/us/plants/blackhaw/): Viburnum prunifolium; Black haw, Stagbush. In season September to November.
+- [Mayapple fruit](https://eaten676.github.io/foragetheworld/us/plants/mayapple/): Podophyllum peltatum; Mayapple, American mandrake. In season July to August.
 
 ## Dishes
 
@@ -272,3 +296,21 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Irish moss blancmange](https://eaten676.github.io/foragetheworld/us/dishes/irish-moss-blancmange/): Irish moss simmered in milk with vanilla and set, a Maine classic.
 - [Dewberry cobbler](https://eaten676.github.io/foragetheworld/us/dishes/dewberry-cobbler/): Early dewberries under a buttery cobbler crust.
 - [Wild apple pie](https://eaten676.github.io/foragetheworld/us/dishes/wild-apple-pie/): Mixed feral apples in a double-crust pie with cinnamon.
+- [Yaupon tea](https://eaten676.github.io/foragetheworld/us/dishes/yaupon-tea/): Toasted yaupon leaves steeped for a smooth, caffeinated tea.
+- [Lemonade berry drink](https://eaten676.github.io/foragetheworld/us/dishes/lemonade-berry-drink/): Berries soaked in cold water, strained and lightly sweetened.
+- [Anise hyssop iced tea](https://eaten676.github.io/foragetheworld/us/dishes/anise-hyssop-iced-tea/): Anise hyssop leaves steeped, chilled and served over ice.
+- [White pine needle tea](https://eaten676.github.io/foragetheworld/us/dishes/white-pine-needle-tea/): Chopped needles steeped (not boiled) for a lemony tea.
+- [Sautéed milkweed pods](https://eaten676.github.io/foragetheworld/us/dishes/saut-ed-milkweed-pods/): Small pods boiled, then sautéed with butter and garlic.
+- [Pickled sea beans](https://eaten676.github.io/foragetheworld/us/dishes/pickled-sea-beans/): Blanched glasswort tips in a light vinegar brine.
+- [Steamed periwinkles](https://eaten676.github.io/foragetheworld/us/dishes/steamed-periwinkles/): Periwinkles boiled in salted water and picked out with a pin.
+- [Nasturtium capers](https://eaten676.github.io/foragetheworld/us/dishes/nasturtium-capers/): Green nasturtium seed pods pickled like capers.
+- [Pin cherry jelly](https://eaten676.github.io/foragetheworld/us/dishes/pin-cherry-jelly/): Pin cherries cooked, strained and set into a tart jelly.
+- [Red huckleberry jam](https://eaten676.github.io/foragetheworld/us/dishes/red-huckleberry-jam/): Tart coastal huckleberries cooked with sugar.
+- [Mayapple jelly](https://eaten676.github.io/foragetheworld/us/dishes/mayapple-jelly/): Pulp of fully ripe yellow mayapples, strained of seeds and skins, set into jelly.
+- [Wild chive butter](https://eaten676.github.io/foragetheworld/us/dishes/wild-chive-butter/): Chopped wild chives beaten into soft butter.
+- [Razor clam chowder](https://eaten676.github.io/foragetheworld/us/dishes/razor-clam-chowder/): Pacific razor clams, potato and cream, a Washington coast classic.
+- [Matsutake rice](https://eaten676.github.io/foragetheworld/us/dishes/matsutake-rice/): Thin-sliced matsutake steamed with rice, soy and dashi.
+- [Lobster mushroom risotto](https://eaten676.github.io/foragetheworld/us/dishes/lobster-mushroom-risotto/): Diced lobster mushroom stirred into a creamy risotto.
+- [Cauliflower mushroom stir-fry](https://eaten676.github.io/foragetheworld/us/dishes/cauliflower-mushroom-stir-fry/): Cleaned cauliflower mushroom torn and stir-fried with garlic and soy.
+- [Wild fennel and sausage pasta](https://eaten676.github.io/foragetheworld/us/dishes/wild-fennel-and-sausage-pasta/): Wild fennel fronds and stalks cooked with sausage and pasta.
+- [Black haw fruit leather](https://eaten676.github.io/foragetheworld/us/dishes/black-haw-fruit-leather/): Sieved black haw pulp spread thin and dried.
