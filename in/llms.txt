@@ -1,6 +1,6 @@
 # Forage India
 
-> A free guide to wild food in India: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 124 dishes to cook with them.
+> A free guide to wild food in India: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 131 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -110,6 +110,12 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Rice bean](https://eaten676.github.io/foragetheworld/in/plants/ricebean/): Vigna umbellata; Naga dal, Sutri, Naurangi. In season October to December.
 - [Velvet bean](https://eaten676.github.io/foragetheworld/in/plants/mucuna/): Mucuna pruriens; Kaunch, Nasagunni, Poonaikkali. In season November to February.
 - [Siali seeds](https://eaten676.github.io/foragetheworld/in/plants/siali/): Phanera vahlii; Siali, Mahul, Maljhan. In season March to May.
+- [Thuthuvalai](https://eaten676.github.io/foragetheworld/in/plants/thuthuvalai/): Solanum trilobatum; Thuthuvalai, Alarka. In season all year round.
+- [Mudakathan keerai](https://eaten676.github.io/foragetheworld/in/plants/mudakathan/): Cardiospermum halicacabum; Mudakathan, Balloon vine, Kanphuti. In season July to January.
+- [Kurdu](https://eaten676.github.io/foragetheworld/in/plants/kurdu/): Celosia argentea; Kurdu, Kurdu bhaji, Silver cock's comb, Pannai keerai. In season June to September.
+- [Termite mushroom](https://eaten676.github.io/foragetheworld/in/plants/termitomyces/): Termitomyces spp.; Kumbh, Putu, Nucchi anabe, Chhatu, Vadhai kalan. In season June to September.
+- [Rugda](https://eaten676.github.io/foragetheworld/in/plants/rugda/): Astraeus hygrometricus; Rugda, Putka, Phutka, Puttu. In season June to August.
+- [Guchhi](https://eaten676.github.io/foragetheworld/in/plants/guchhi/): Morchella spp.; Guchhi, Kanguch, Morel. In season March to May.
 
 ## Dishes
 
@@ -237,3 +243,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Sitaphal basundi](https://eaten676.github.io/foragetheworld/in/dishes/sitaphal-basundi/): Custard apple pulp folded into reduced, sweetened milk.
 - [Nolen gur sandesh](https://eaten676.github.io/foragetheworld/in/dishes/nolen-gur-sandesh/): Fresh chhena kneaded with date-palm jaggery. Bengal's winter sweet.
 - [Chironji barfi](https://eaten676.github.io/foragetheworld/in/dishes/chironji-barfi/): Toasted chironji in a milk and sugar fudge.
+- [Ponnanganni keerai poriyal](https://eaten676.github.io/foragetheworld/in/dishes/ponnanganni-keerai-poriyal/): Chopped ponnanganni stir-fried with mustard seeds, urad dal and grated coconut.
+- [Thuthuvalai rasam](https://eaten676.github.io/foragetheworld/in/dishes/thuthuvalai-rasam/): Thuthuvalai leaves sautéed and simmered in a pepper and tamarind rasam.
+- [Mudakathan dosa](https://eaten676.github.io/foragetheworld/in/dishes/mudakathan-dosa/): Mudakathan leaves ground into the dosa batter for green, slightly bitter dosas.
+- [Kurdu bhaji](https://eaten676.github.io/foragetheworld/in/dishes/kurdu-bhaji/): Kurdu leaves with onion, garlic and a little besan, Maharashtra style.
+- [Termite mushroom curry](https://eaten676.github.io/foragetheworld/in/dishes/termite-mushroom-curry/): Cleaned termite mushrooms cooked in an onion, tomato and spice masala.
+- [Rugda masala](https://eaten676.github.io/foragetheworld/in/dishes/rugda-masala/): Young rugda washed, halved and cooked in a spicy onion masala.
+- [Guchhi pulao](https://eaten676.github.io/foragetheworld/in/dishes/guchhi-pulao/): Soaked dried morels cooked with basmati rice, ghee and whole spices.

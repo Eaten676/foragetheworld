@@ -1,6 +1,6 @@
 # Forage Sweden
 
-> A free guide to wild food in Sweden: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 29 dishes to cook with them.
+> A free guide to wild food in Sweden: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 37 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -100,6 +100,23 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/se/plants/pineappleweed/): Matricaria discoidea; Gatkamomill. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/se/plants/whiteclover/): Trifolium repens; Vitklöver. In season June to August.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/se/plants/fireweed/): Chamerion angustifolium; Mjölkört. In season May to August.
+- [Hairy bittercress](https://eaten676.github.io/foragetheworld/se/plants/bittercress/): Cardamine hirsuta; Bergbräsma. In season April to June.
+- [Carrageen moss](https://eaten676.github.io/foragetheworld/se/plants/carrageen/): Chondrus crispus; Karragenalg. In season May to August.
+- [Dulse](https://eaten676.github.io/foragetheworld/se/plants/dulse/): Palmaria palmata; Söl. In season April to September.
+- [Laver](https://eaten676.github.io/foragetheworld/se/plants/laver/): Porphyra umbilicalis; Purpursnöre. In season October to April.
+- [Gutweed](https://eaten676.github.io/foragetheworld/se/plants/gutweed/): Ulva intestinalis; Gutweed. In season March to October.
+- [Cockles](https://eaten676.github.io/foragetheworld/se/plants/cockleeu/): Cerastoderma edule; Cockles. In season September to April.
+- [Ribwort plantain](https://eaten676.github.io/foragetheworld/se/plants/plantain/): Plantago lanceolata; Svartkämpar. In season May to August.
+- [Common mallow](https://eaten676.github.io/foragetheworld/se/plants/mallow/): Malva sylvestris; Common mallow. In season May to September.
+- [Burdock root](https://eaten676.github.io/foragetheworld/se/plants/burdock/): Arctium lappa; Stor kardborre. In season May to September.
+- [Hop shoots](https://eaten676.github.io/foragetheworld/se/plants/hops/): Humulus lupulus; Humle. In season April to June.
+- [Blackberry](https://eaten676.github.io/foragetheworld/se/plants/blackberry/): Rubus fruticosus; Björnbär. In season August to September.
+- [Beechnut](https://eaten676.github.io/foragetheworld/se/plants/beechnut/): Fagus sylvatica; Bok. In season September to October.
+- [Wood avens root](https://eaten676.github.io/foragetheworld/se/plants/woodavens/): Geum urbanum; Nejlikrot. In season May to September.
+- [Cherry plum](https://eaten676.github.io/foragetheworld/se/plants/cherryplum/): Prunus cerasifera; Körsbärsplommon. In season August.
+- [Jelly ear](https://eaten676.github.io/foragetheworld/se/plants/jellyear/): Auricularia auricula-judae; Jelly ear. In season all year round.
+- [Japanese knotweed shoots](https://eaten676.github.io/foragetheworld/se/plants/knotweed/): Reynoutria japonica; Japanese knotweed shoots. In season March to May.
+- [Wild chamomile](https://eaten676.github.io/foragetheworld/se/plants/chamomile/): Matricaria chamomilla; Kamomill. In season June to August.
 
 ## Dishes
 
@@ -132,3 +149,11 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Angelica stems with fish (kvanne)](https://eaten676.github.io/foragetheworld/se/dishes/angelica-stems-with-fish/): Young kvanne stems cooked with char, a Sámi tradition.
 - [Chaga tea (sprängticka)](https://eaten676.github.io/foragetheworld/se/dishes/chaga-tea/): Chaga simmered into tea.
 - [Black trumpet butter](https://eaten676.github.io/foragetheworld/se/dishes/black-trumpet-butter/): Dried trumpets powdered into butter.
+- [Chamomile tea (kamomillte)](https://eaten676.github.io/foragetheworld/se/dishes/chamomile-tea/): Dried chamomile flowers steeped for a calming tea.
+- [Blackberry jam (björnbärssylt)](https://eaten676.github.io/foragetheworld/se/dishes/blackberry-jam/): Blackberries cooked with sugar.
+- [Hop shoots in butter (humleskott)](https://eaten676.github.io/foragetheworld/se/dishes/hop-shoots-in-butter/): Tender hop tips sautéed in butter, like wild asparagus.
+- [Roasted beechnuts (bokollon)](https://eaten676.github.io/foragetheworld/se/dishes/roasted-beechnuts/): Shelled beechnuts dry-roasted and salted, in small amounts.
+- [Steamed cockles (hjärtmusslor)](https://eaten676.github.io/foragetheworld/se/dishes/steamed-cockles/): West-coast cockles steamed with wine and dill.
+- [Nettle pancakes (nässelpannkakor)](https://eaten676.github.io/foragetheworld/se/dishes/nettle-pancakes/): Blanched nettles chopped into thin pancake batter, served with lingonberries.
+- [Wild garlic butter (ramslökssmör)](https://eaten676.github.io/foragetheworld/se/dishes/wild-garlic-butter/): Chopped ramslök beaten into butter with salt.
+- [Gooseberry jam (krusbärssylt)](https://eaten676.github.io/foragetheworld/se/dishes/gooseberry-jam/): Wild gooseberries cooked with sugar.

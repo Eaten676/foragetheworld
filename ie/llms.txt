@@ -1,6 +1,6 @@
 # Forage Ireland
 
-> A free guide to wild food in Ireland: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 39 dishes to cook with them.
+> A free guide to wild food in Ireland: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 41 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -112,6 +112,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [White clover](https://eaten676.github.io/foragetheworld/ie/plants/whiteclover/): Trifolium repens; White clover, Seamair bhán. In season May to September.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/ie/plants/fireweed/): Chamerion angustifolium; Rosebay willowherb, Fireweed. In season April to August.
 - [Salad burnet](https://eaten676.github.io/foragetheworld/ie/plants/saladburnet/): Poterium sanguisorba; Salad burnet. In season March to September.
+- [Wild chamomile](https://eaten676.github.io/foragetheworld/ie/plants/chamomile/): Matricaria chamomilla; Chamomile. In season June to August.
+- [Saffron milk cap](https://eaten676.github.io/foragetheworld/ie/plants/saffronmilkcap/): Lactarius deliciosus / L. deterrimus; Saffron milk cap. In season August to October.
+- [Sweet woodruff](https://eaten676.github.io/foragetheworld/ie/plants/woodruff/): Galium odoratum; Sweet woodruff. In season April to May.
+- [Beach rose](https://eaten676.github.io/foragetheworld/ie/plants/rugosa/): Rosa rugosa; Japanese rose. In season August to October.
 
 ## Dishes
 
@@ -154,3 +158,5 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Sea spaghetti carbonara](https://eaten676.github.io/foragetheworld/ie/dishes/sea-spaghetti-carbonara/): Blanched sea spaghetti tossed with bacon, egg and cheese.
 - [Wild mushroom and blewit stew](https://eaten676.github.io/foragetheworld/ie/dishes/wild-mushroom-and-blewit-stew/): Autumn mushrooms braised with onions and stout.
 - [Damson jam](https://eaten676.github.io/foragetheworld/ie/dishes/damson-jam/): Old-orchard damsons cooked into jam.
+- [Woodruff-infused wine (May wine)](https://eaten676.github.io/foragetheworld/ie/dishes/woodruff-infused-wine/): Wilted woodruff sprigs steeped in white wine for a few hours.
+- [Rugosa rosehip syrup](https://eaten676.github.io/foragetheworld/ie/dishes/rugosa-rosehip-syrup/): Big rugosa hips simmered, double-strained and sweetened.

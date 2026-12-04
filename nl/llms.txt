@@ -1,6 +1,6 @@
 # Forage Netherlands
 
-> A free guide to wild food in the Netherlands: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 31 dishes to cook with them.
+> A free guide to wild food in the Netherlands: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 37 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -113,6 +113,15 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/nl/plants/pineappleweed/): Matricaria discoidea; Schijfkamille. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/nl/plants/whiteclover/): Trifolium repens; Witte klaver. In season May to September.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/nl/plants/fireweed/): Chamerion angustifolium; Wilgenroosje. In season April to August.
+- [Garden angelica](https://eaten676.github.io/foragetheworld/nl/plants/angelica/): Angelica archangelica; Garden angelica. In season May to July.
+- [Burdock root](https://eaten676.github.io/foragetheworld/nl/plants/burdock/): Arctium lappa; Grote klit. In season April to October.
+- [Barberry](https://eaten676.github.io/foragetheworld/nl/plants/barberry/): Berberis vulgaris; Barberry. In season September to October.
+- [Laver](https://eaten676.github.io/foragetheworld/nl/plants/laver/): Porphyra umbilicalis; Purperwier. In season October to April.
+- [Wild gooseberry](https://eaten676.github.io/foragetheworld/nl/plants/gooseberry/): Ribes uva-crispa; Kruisbes. In season June to July.
+- [Lingonberry](https://eaten676.github.io/foragetheworld/nl/plants/lingonberry/): Vaccinium vitis-idaea; Rode bosbes. In season August to October.
+- [Wood sorrel](https://eaten676.github.io/foragetheworld/nl/plants/woodsorrel/): Oxalis acetosella; Witte klaverzuring. In season April to September.
+- [Wild thyme](https://eaten676.github.io/foragetheworld/nl/plants/thyme/): Thymus serpyllum; Kleine tijm. In season June to August.
+- [Spruce tips](https://eaten676.github.io/foragetheworld/nl/plants/spruce/): Picea abies; Sparrenscheuten. In season May to June.
 
 ## Dishes
 
@@ -147,3 +156,9 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Oyster mushroom stir-fry](https://eaten676.github.io/foragetheworld/nl/dishes/oyster-mushroom-stir-fry/): Oesterzwammen fried crisp with garlic.
 - [Juneberry jam (krentenjam)](https://eaten676.github.io/foragetheworld/nl/dishes/juneberry-jam/): Krentenboompje berries cooked into jam.
 - [Medlar compote (mispel)](https://eaten676.github.io/foragetheworld/nl/dishes/medlar-compote/): Bletted medlars stewed with cinnamon.
+- [Lingonberry compote (vossenbessen)](https://eaten676.github.io/foragetheworld/nl/dishes/lingonberry-compote/): Lingonberries cooked with a little sugar, for game and stamppot.
+- [Spruce tip syrup (sparrenscheuten)](https://eaten676.github.io/foragetheworld/nl/dishes/spruce-tip-syrup/): Young spruce tips layered with sugar into a resinous syrup.
+- [Candied angelica stems (engelwortel)](https://eaten676.github.io/foragetheworld/nl/dishes/candied-angelica-stems/): Young angelica stems simmered in syrup and dried.
+- [Hop shoots with egg (hopscheuten)](https://eaten676.github.io/foragetheworld/nl/dishes/hop-shoots-with-egg/): Blanched hop shoots with a soft egg and butter sauce, a spring delicacy.
+- [Dandelion salad (paardenbloemsalade)](https://eaten676.github.io/foragetheworld/nl/dishes/dandelion-salad/): Young dandelion leaves with bacon and a warm vinaigrette.
+- [Nettle stamppot (brandnetelstamppot)](https://eaten676.github.io/foragetheworld/nl/dishes/nettle-stamppot/): Blanched nettles mashed through potatoes with butter.

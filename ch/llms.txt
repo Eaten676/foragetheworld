@@ -1,6 +1,6 @@
 # Forage Switzerland
 
-> A free guide to wild food in Switzerland: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 34 dishes to cook with them.
+> A free guide to wild food in Switzerland: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 36 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -105,6 +105,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/ch/plants/pineappleweed/): Matricaria discoidea; Strahlenlose Kamille, Matricaire odorante. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/ch/plants/whiteclover/): Trifolium repens; Weißklee, Trèfle blanc, Trifoglio bianco. In season May to September.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/ch/plants/fireweed/): Chamerion angustifolium; Schmalblättriges Weidenröschen. In season April to August.
+- [Burdock root](https://eaten676.github.io/foragetheworld/ch/plants/burdock/): Arctium lappa; Große Klette, Grande bardane, Bardana. In season April to October.
+- [Crowberry](https://eaten676.github.io/foragetheworld/ch/plants/crowberry/): Empetrum nigrum; Krähenbeere. In season August to September.
+- [Wild gooseberry](https://eaten676.github.io/foragetheworld/ch/plants/gooseberry/): Ribes uva-crispa; Stachelbeere, Groseille à maquereau, Uva spina. In season June to July.
+- [Orache](https://eaten676.github.io/foragetheworld/ch/plants/orach/): Atriplex prostrata / A. patula; Melde, Arroche. In season May to September.
 
 ## Dishes
 
@@ -142,3 +146,5 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Horn of plenty pasta (Herbsttrompeten)](https://eaten676.github.io/foragetheworld/ch/dishes/horn-of-plenty-pasta/): Black trumpets with butter, garlic and tagliatelle.
 - [Wild pear butter (Birnenhonig)](https://eaten676.github.io/foragetheworld/ch/dishes/wild-pear-butter/): Wild pear juice boiled down to a dark syrup, a Swiss tradition.
 - [Medlar compote (Mispelkompott)](https://eaten676.github.io/foragetheworld/ch/dishes/medlar-compote/): Bletted medlars stewed with sugar.
+- [Gooseberry compote (Stachelbeerkompott)](https://eaten676.github.io/foragetheworld/ch/dishes/gooseberry-compote/): Wild gooseberries stewed with sugar.
+- [Burdock root stir-fry (Klettenwurzel)](https://eaten676.github.io/foragetheworld/ch/dishes/burdock-root-stir-fry/): Peeled first-year burdock root cut thin and fried with soy and sesame.

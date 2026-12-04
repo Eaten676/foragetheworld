@@ -1,6 +1,6 @@
 # Forage Australia
 
-> A free guide to wild food in Australia: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 48 dishes to cook with them.
+> A free guide to wild food in Australia: which wild plants are in season in each state and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 55 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -85,6 +85,23 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Rose hips](https://eaten676.github.io/foragetheworld/au/plants/rosehip/): Rosa canina; Rose hips, Briar rose. In season March to June.
 - [Cherry plum](https://eaten676.github.io/foragetheworld/au/plants/cherryplum/): Prunus cerasifera; Cherry plum. In season December to January.
 - [Three-cornered leek](https://eaten676.github.io/foragetheworld/au/plants/threecorner/): Allium triquetrum; Three-cornered garlic, Onion weed. In season June to October.
+- [Sow thistle](https://eaten676.github.io/foragetheworld/au/plants/sowthistle/): Sonchus oleraceus; Sow thistle, Milk thistle. In season all year round.
+- [Fat hen](https://eaten676.github.io/foragetheworld/au/plants/fathen/): Chenopodium album; Fat hen, Lamb's quarters. In season October to March.
+- [Wild radish](https://eaten676.github.io/foragetheworld/au/plants/wildradish/): Raphanus raphanistrum; Wild radish. In season June to October.
+- [Sea rocket](https://eaten676.github.io/foragetheworld/au/plants/searocket/): Cakile maritima; Sea rocket. In season September to April.
+- [Cleavers](https://eaten676.github.io/foragetheworld/au/plants/cleavers/): Galium aparine; Cleavers, Sticky weed. In season July to October.
+- [Ribwort plantain](https://eaten676.github.io/foragetheworld/au/plants/plantain/): Plantago lanceolata; Ribwort plantain. In season all year round.
+- [Elderflower](https://eaten676.github.io/foragetheworld/au/plants/elderflower/): Sambucus nigra; Elderflower. In season October to December.
+- [Elderberry](https://eaten676.github.io/foragetheworld/au/plants/elderberry/): Sambucus nigra; Elderberry. In season January to March.
+- [Hawthorn](https://eaten676.github.io/foragetheworld/au/plants/hawthorn/): Crataegus monogyna; Hawthorn. In season March to May.
+- [Wild apple](https://eaten676.github.io/foragetheworld/au/plants/wildapple/): Malus domestica (feral); Wild apple, Roadside apple. In season February to May.
+- [Chicory](https://eaten676.github.io/foragetheworld/au/plants/chicory/): Cichorium intybus; Chicory. In season August to November.
+- [Shaggy inkcap](https://eaten676.github.io/foragetheworld/au/plants/shaggymane/): Coprinus comatus; Shaggy ink cap. In season March to June.
+- [Giant puffball](https://eaten676.github.io/foragetheworld/au/plants/puffball/): Calvatia and Lycoperdon spp.; Puffball. In season February to May.
+- [Wood ear](https://eaten676.github.io/foragetheworld/au/plants/hakeka/): Auricularia spp.; Wood ear, Jelly ear. In season all year round.
+- [Kangaroo apple](https://eaten676.github.io/foragetheworld/au/plants/poroporo/): Solanum aviculare; Kangaroo apple, Gunyang. In season December to April.
+- [Seablite](https://eaten676.github.io/foragetheworld/au/plants/seablite/): Suaeda australis; Austral seablite, Seablite. In season September to March.
+- [Peanut tree seeds](https://eaten676.github.io/foragetheworld/au/plants/peanuttree/): Sterculia quadrifida; Peanut tree, Red-fruited kurrajong, Kuman. In season December to March.
 
 ## Dishes
 
@@ -136,3 +153,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Home-cured olives](https://eaten676.github.io/foragetheworld/au/dishes/home-cured-olives/): Wild olives cured in brine for months.
 - [Nasturtium capers](https://eaten676.github.io/foragetheworld/au/dishes/nasturtium-capers/): Green nasturtium seeds pickled in vinegar.
 - [Apple berry crumble](https://eaten676.github.io/foragetheworld/au/dishes/apple-berry-crumble/): Ripe apple berries under an oat crumble.
+- [Seablite with grilled fish](https://eaten676.github.io/foragetheworld/au/dishes/seablite-with-grilled-fish/): Blanched seablite tips served under grilled fish with lemon.
+- [Roasted peanut tree seeds](https://eaten676.github.io/foragetheworld/au/dishes/roasted-peanut-tree-seeds/): Peeled kuman seeds dry-roasted and salted.
+- [Elderflower cordial](https://eaten676.github.io/foragetheworld/au/dishes/elderflower-cordial/): Elderflower heads steeped with sugar, lemon and citric acid.
+- [Hawthorn ketchup](https://eaten676.github.io/foragetheworld/au/dishes/hawthorn-ketchup/): Haws simmered in vinegar, sieved and sweetened.
+- [Kangaroo apple chutney](https://eaten676.github.io/foragetheworld/au/dishes/kangaroo-apple-chutney/): Fully ripe, soft orange kangaroo apples cooked with onion, vinegar and spice.
+- [Puffball steaks](https://eaten676.github.io/foragetheworld/au/dishes/puffball-steaks/): Thick slices of firm white puffball fried in butter with garlic.
+- [Sow thistle and feta pie](https://eaten676.github.io/foragetheworld/au/dishes/sow-thistle-and-feta-pie/): Blanched sow thistle with feta and egg in filo pastry.

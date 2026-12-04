@@ -1,6 +1,6 @@
 # Forage Germany
 
-> A free guide to wild food in Germany: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 37 dishes to cook with them.
+> A free guide to wild food in Germany: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 39 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -122,6 +122,12 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/de/plants/pineappleweed/): Matricaria discoidea; Strahlenlose Kamille. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/de/plants/whiteclover/): Trifolium repens; Weißklee. In season May to September.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/de/plants/fireweed/): Chamerion angustifolium; Schmalblättriges Weidenröschen. In season April to August.
+- [Garden angelica](https://eaten676.github.io/foragetheworld/de/plants/angelica/): Angelica archangelica; Echte Engelwurz. In season May to July.
+- [Crowberry](https://eaten676.github.io/foragetheworld/de/plants/crowberry/): Empetrum nigrum; Krähenbeere. In season August to September.
+- [Gutweed](https://eaten676.github.io/foragetheworld/de/plants/gutweed/): Ulva intestinalis; Darmtang. In season March to October.
+- [Sea lettuce](https://eaten676.github.io/foragetheworld/de/plants/sealettuce/): Ulva lactuca; Meersalat. In season April to September.
+- [Sea purslane](https://eaten676.github.io/foragetheworld/de/plants/seapurslane/): Atriplex portulacoides; Portulak-Keilmelde. In season April to October.
+- [Periwinkles](https://eaten676.github.io/foragetheworld/de/plants/periwinkle/): Littorina littorea; Strandschnecke. In season January to December.
 
 ## Dishes
 
@@ -162,3 +168,5 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Cauliflower fungus in batter (Krause Glucke)](https://eaten676.github.io/foragetheworld/de/dishes/cauliflower-fungus-in-batter/): Krause Glucke slices battered and fried like schnitzel.
 - [Damson cake (Zwetschgendatschi)](https://eaten676.github.io/foragetheworld/de/dishes/damson-cake/): Sheet cake topped with halved plums.
 - [Wild pear schnapps (Wildbirnenschnaps)](https://eaten676.github.io/foragetheworld/de/dishes/wild-pear-schnapps/): Dried wild pears infused in brandy.
+- [Sea purslane salad (Portulak-Keilmelde)](https://eaten676.github.io/foragetheworld/de/dishes/sea-purslane-salad/): Salty sea purslane leaves with cucumber and a light vinaigrette.
+- [Periwinkles in garlic butter (Strandschnecken)](https://eaten676.github.io/foragetheworld/de/dishes/periwinkles-in-garlic-butter/): Periwinkles boiled, picked and tossed in garlic butter.

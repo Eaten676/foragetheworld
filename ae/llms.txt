@@ -1,6 +1,6 @@
 # Forage United Arab Emirates
 
-> A free guide to wild food in the UAE: which wild plants are in season in each emirate and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 15 dishes to cook with them.
+> A free guide to wild food in the UAE: which wild plants are in season in each emirate and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 20 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -27,6 +27,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Arak berries](https://eaten676.github.io/foragetheworld/ae/plants/arak/): Salvadora persica; Arak, Kabath, Toothbrush tree. In season April to June.
 - [Tropical almond](https://eaten676.github.io/foragetheworld/ae/plants/tropicalalmond/): Terminalia catappa; Beydam, Indian almond. In season May to November.
 - [Mulberries](https://eaten676.github.io/foragetheworld/ae/plants/mulberryae/): Morus alba; Toot. In season March to May.
+- [Desert thorn berries](https://eaten676.github.io/foragetheworld/ae/plants/awsaj/): Lycium shawii; Awsaj, Arabian boxthorn, Desert thorn. In season December to April.
+- [Samphire](https://eaten676.github.io/foragetheworld/ae/plants/samphire/): Salicornia spp.; Samphire, Glasswort, Sea asparagus. In season November to April.
+- [Tamarind](https://eaten676.github.io/foragetheworld/ae/plants/tamarind/): Tamarindus indica; Tamr hindi, Tamarind. In season January to April.
+- [Wild mint](https://eaten676.github.io/foragetheworld/ae/plants/horsemint/): Mentha longifolia; Habaq, Horse mint, Wild mint. In season October to May.
 
 ## Dishes
 
@@ -45,3 +49,8 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Luqaimat with date syrup](https://eaten676.github.io/foragetheworld/ae/dishes/luqaimat-with-date-syrup/): Crisp fried dough balls drizzled with dibs.
 - [Fresh rutab](https://eaten676.github.io/foragetheworld/ae/dishes/fresh-rutab/): Soft, half-ripe summer dates eaten straight from the bunch with Arabic coffee.
 - [Sidr fruit snack](https://eaten676.github.io/foragetheworld/ae/dishes/sidr-fruit-snack/): Ripe nabq eaten fresh or sun-dried.
+- [Tamarind juice](https://eaten676.github.io/foragetheworld/ae/dishes/tamarind-juice/): Tamarind pulp soaked, strained and sweetened, served chilled; a Ramadan favourite.
+- [Mint tea](https://eaten676.github.io/foragetheworld/ae/dishes/mint-tea/): Black tea steeped with a handful of fresh mint and sugar.
+- [Lemon mint juice](https://eaten676.github.io/foragetheworld/ae/dishes/lemon-mint-juice/): Fresh mint blended with lemon juice, water, sugar and ice.
+- [Samphire salad](https://eaten676.github.io/foragetheworld/ae/dishes/samphire-salad/): Blanched samphire tips with tomato, onion, lemon and olive oil.
+- [Tamarind chutney](https://eaten676.github.io/foragetheworld/ae/dishes/tamarind-chutney/): Tamarind pulp simmered with jaggery or dates, cumin and chilli.

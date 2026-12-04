@@ -1,6 +1,6 @@
 # Forage Norway
 
-> A free guide to wild food in Norway: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 32 dishes to cook with them.
+> A free guide to wild food in Norway: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 39 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -89,6 +89,26 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/no/plants/pineappleweed/): Matricaria discoidea; Tunbalderbrå. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/no/plants/whiteclover/): Trifolium repens; Kvitkløver. In season June to August.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/no/plants/fireweed/): Chamerion angustifolium; Geitrams. In season May to August.
+- [Hairy bittercress](https://eaten676.github.io/foragetheworld/no/plants/bittercress/): Cardamine hirsuta; Rundskulpe. In season April to June.
+- [Carrageen moss](https://eaten676.github.io/foragetheworld/no/plants/carrageen/): Chondrus crispus; Krusflik. In season May to August.
+- [Laver](https://eaten676.github.io/foragetheworld/no/plants/laver/): Porphyra umbilicalis; Fjærehinne. In season October to April.
+- [Gutweed](https://eaten676.github.io/foragetheworld/no/plants/gutweed/): Ulva intestinalis; Gutweed. In season March to October.
+- [Pepper dulse](https://eaten676.github.io/foragetheworld/no/plants/pepperdulse/): Osmundea pinnatifida; Pepper dulse. In season all year round.
+- [Cockles](https://eaten676.github.io/foragetheworld/no/plants/cockleeu/): Cerastoderma edule; Cockles. In season September to April.
+- [Fat hen](https://eaten676.github.io/foragetheworld/no/plants/fathen/): Chenopodium album; Meldestokk. In season June to September.
+- [Ribwort plantain](https://eaten676.github.io/foragetheworld/no/plants/plantain/): Plantago lanceolata; Smalkjempe. In season May to August.
+- [Burdock root](https://eaten676.github.io/foragetheworld/no/plants/burdock/): Arctium lappa; Storborre. In season May to September.
+- [Garlic mustard](https://eaten676.github.io/foragetheworld/no/plants/garlicmustard/): Alliaria petiolata; Løkurt. In season April to June.
+- [Ground ivy](https://eaten676.github.io/foragetheworld/no/plants/groundivy/): Glechoma hederacea; Korsknapp. In season May to July.
+- [Hawthorn](https://eaten676.github.io/foragetheworld/no/plants/hawthorn/): Crataegus monogyna; Hagtorn. In season September to October.
+- [Sloe](https://eaten676.github.io/foragetheworld/no/plants/sloe/): Prunus spinosa; Slåpetorn. In season September to November.
+- [Crab apple](https://eaten676.github.io/foragetheworld/no/plants/crabapple/): Malus sylvestris; Villeple. In season September to October.
+- [Lime blossom](https://eaten676.github.io/foragetheworld/no/plants/linden/): Tilia cordata; Lind. In season July.
+- [Wood avens root](https://eaten676.github.io/foragetheworld/no/plants/woodavens/): Geum urbanum; Kratthumleblom. In season May to September.
+- [Field mushroom](https://eaten676.github.io/foragetheworld/no/plants/fieldmushroom/): Agaricus campestris; Field mushroom. In season August to October.
+- [Cauliflower fungus](https://eaten676.github.io/foragetheworld/no/plants/cauliflowerfungus/): Sparassis crispa; Cauliflower fungus. In season August to November.
+- [Common mallow](https://eaten676.github.io/foragetheworld/no/plants/mallow/): Malva sylvestris; Common mallow. In season May to September.
+- [Japanese knotweed shoots](https://eaten676.github.io/foragetheworld/no/plants/knotweed/): Reynoutria japonica; Japanese knotweed shoots. In season March to May.
 
 ## Dishes
 
@@ -124,3 +144,10 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Angelica and fish (kvann)](https://eaten676.github.io/foragetheworld/no/dishes/angelica-and-fish/): Young kvann stems cooked with fish, after Sámi and coastal tradition.
 - [Chaga tea (kjuke-te)](https://eaten676.github.io/foragetheworld/no/dishes/chaga-tea/): Chaga simmered for hours into tea.
 - [Fireweed tea (geitrams-te)](https://eaten676.github.io/foragetheworld/no/dishes/fireweed-tea/): Fermented fireweed leaves brewed as tea.
+- [Carrageen pudding (karragenpudding)](https://eaten676.github.io/foragetheworld/no/dishes/carrageen-pudding/): Carrageen simmered in milk with vanilla and set into a soft pudding.
+- [Steamed cockles (hjerteskjell)](https://eaten676.github.io/foragetheworld/no/dishes/steamed-cockles/): Cockles purged, then steamed open with white wine and garlic.
+- [Linden flower tea (lindeblomst-te)](https://eaten676.github.io/foragetheworld/no/dishes/linden-flower-tea/): Dried lime blossoms steeped for a honeyed tea.
+- [Hawthorn and crab apple jelly](https://eaten676.github.io/foragetheworld/no/dishes/hawthorn-and-crab-apple-jelly/): Haws and crab apples cooked, strained and set into jelly.
+- [Cauliflower mushroom in cream (blomkålsopp)](https://eaten676.github.io/foragetheworld/no/dishes/cauliflower-mushroom-in-cream/): Cleaned cauliflower mushroom fried and finished with cream.
+- [Nettle pancakes (neslepannekaker)](https://eaten676.github.io/foragetheworld/no/dishes/nettle-pancakes/): Blanched nettles in pancake batter, served with bacon.
+- [Crab apple jelly (villeplegelé)](https://eaten676.github.io/foragetheworld/no/dishes/crab-apple-jelly/): Crab apples cooked, strained and set into a clear jelly.

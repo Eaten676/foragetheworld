@@ -1,6 +1,6 @@
 # Forage New Zealand
 
-> A free guide to wild food in New Zealand: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 35 dishes to cook with them.
+> A free guide to wild food in New Zealand: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 44 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -68,6 +68,22 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Raupō](https://eaten676.github.io/foragetheworld/nz/plants/raupo/): Typha orientalis; Raupō. In season November to January.
 - [Hīnau](https://eaten676.github.io/foragetheworld/nz/plants/hinau/): Elaeocarpus dentatus; Hīnau. In season February to May.
 - [Kahikatea berries](https://eaten676.github.io/foragetheworld/nz/plants/kahikatea/): Dacrycarpus dacrydioides; Kahikatea berries. In season March to May.
+- [Miner's lettuce](https://eaten676.github.io/foragetheworld/nz/plants/minerslettuce/): Claytonia perfoliata; Miner's lettuce, Claytonia. In season June to October.
+- [Sea rocket](https://eaten676.github.io/foragetheworld/nz/plants/searocket/): Cakile maritima; Sea rocket. In season September to April.
+- [Chicory](https://eaten676.github.io/foragetheworld/nz/plants/chicory/): Cichorium intybus; Chicory. In season August to November.
+- [Wild apple](https://eaten676.github.io/foragetheworld/nz/plants/wildapple/): Malus domestica (feral); Wild apple, Roadside apple. In season February to May.
+- [Wild raspberry](https://eaten676.github.io/foragetheworld/nz/plants/raspberry/): Rubus idaeus subsp. strigosus; Wild raspberry. In season December to February.
+- [Giant puffball](https://eaten676.github.io/foragetheworld/nz/plants/puffball/): Calvatia and Lycoperdon spp.; Puffball, Pukurau. In season January to April.
+- [Wood blewit](https://eaten676.github.io/foragetheworld/nz/plants/blewit/): Lepista nuda; Wood blewit. In season April to July.
+- [Sheep sorrel](https://eaten676.github.io/foragetheworld/nz/plants/sheepsorrel/): Rumex acetosella; Sheep's sorrel. In season August to April.
+- [Wild radish](https://eaten676.github.io/foragetheworld/nz/plants/wildradish/): Raphanus raphanistrum; Wild radish. In season August to November.
+- [Yarrow](https://eaten676.github.io/foragetheworld/nz/plants/yarrow/): Achillea millefolium; Yarrow. In season October to March.
+- [Red clover](https://eaten676.github.io/foragetheworld/nz/plants/redclover/): Trifolium pratense; Red clover. In season October to March.
+- [Purslane](https://eaten676.github.io/foragetheworld/nz/plants/purslane/): Portulaca oleracea; Purslane, Poipapa. In season December to March.
+- [Makomako berries](https://eaten676.github.io/foragetheworld/nz/plants/makomako/): Aristotelia serrata; Makomako, Wineberry. In season December to March.
+- [Tuatua](https://eaten676.github.io/foragetheworld/nz/plants/tuatua/): Paphies subtriangulata; Tuatua. In season all year round.
+- [Pūpū · Cat's eye](https://eaten676.github.io/foragetheworld/nz/plants/catseye/): Lunella smaragda; Pūpū, Cat's eye, Ataata. In season all year round.
+- [Glasswort](https://eaten676.github.io/foragetheworld/nz/plants/ureure/): Salicornia quinqueflora; Ureure, Glasswort, Native samphire. In season September to April.
 
 ## Dishes
 
@@ -106,3 +122,12 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pungapunga (raupō pollen cake)](https://eaten676.github.io/foragetheworld/nz/dishes/pungapunga/): Golden raupō pollen mixed with water and steamed or baked.
 - [Gorse flower cordial](https://eaten676.github.io/foragetheworld/nz/dishes/gorse-flower-cordial/): Coconut-scented cordial from gorse blossom.
 - [Cherry guava jelly](https://eaten676.github.io/foragetheworld/nz/dishes/cherry-guava-jelly/): Cherry guavas cooked and strained into jelly.
+- [Makomako cordial](https://eaten676.github.io/foragetheworld/nz/dishes/makomako-cordial/): Ripe wineberries simmered with sugar and lemon, strained and bottled.
+- [Tuatua fritters](https://eaten676.github.io/foragetheworld/nz/dishes/tuatua-fritters/): Minced tuatua in a light batter, fried golden.
+- [Steamed pūpū with garlic butter](https://eaten676.github.io/foragetheworld/nz/dishes/steamed-p-p-with-garlic-butter/): Cat's eyes boiled, picked out and tossed in garlic butter.
+- [Glasswort with butter](https://eaten676.github.io/foragetheworld/nz/dishes/glasswort-with-butter/): Glasswort tips blanched for seconds and tossed in butter.
+- [Wild apple and blackberry crumble](https://eaten676.github.io/foragetheworld/nz/dishes/wild-apple-and-blackberry-crumble/): Roadside apples and blackberries under a buttery oat crumble.
+- [Miner's lettuce salad](https://eaten676.github.io/foragetheworld/nz/dishes/miner-s-lettuce-salad/): Miner's lettuce with a lemon and olive oil dressing.
+- [Puffball schnitzel](https://eaten676.github.io/foragetheworld/nz/dishes/puffball-schnitzel/): Thick slices of firm white puffball, crumbed and pan-fried.
+- [Blewit and bacon pasta](https://eaten676.github.io/foragetheworld/nz/dishes/blewit-and-bacon-pasta/): Well-cooked wood blewits with bacon, cream and pasta.
+- [Yarrow tea](https://eaten676.github.io/foragetheworld/nz/dishes/yarrow-tea/): Dried yarrow leaves and flowers steeped for a bitter herbal tea.

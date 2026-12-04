@@ -1,6 +1,6 @@
 # Forage United Kingdom
 
-> A free guide to wild food in the UK: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 44 dishes to cook with them.
+> A free guide to wild food in the UK: which wild plants are in season in each region and month, how to recognise and harvest them, the dangerous lookalikes to avoid, and 47 dishes to cook with them.
 
 Seasons and ranges are approximate. Every plant should be confirmed with an experienced local forager before eating.
 
@@ -125,6 +125,15 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Pineapple weed](https://eaten676.github.io/foragetheworld/uk/plants/pineappleweed/): Matricaria discoidea; Pineapple weed. In season June to September.
 - [White clover](https://eaten676.github.io/foragetheworld/uk/plants/whiteclover/): Trifolium repens; White clover. In season May to September.
 - [Rosebay willowherb](https://eaten676.github.io/foragetheworld/uk/plants/fireweed/): Chamerion angustifolium; Rosebay willowherb, Fireweed. In season April to August.
+- [Bird cherry](https://eaten676.github.io/foragetheworld/uk/plants/birdcherry/): Prunus padus; Bird cherry. In season July to August.
+- [Wild blackcurrant](https://eaten676.github.io/foragetheworld/uk/plants/blackcurrant/): Ribes nigrum; Blackcurrant. In season July to August.
+- [Bog cranberry](https://eaten676.github.io/foragetheworld/uk/plants/cranberry/): Vaccinium oxycoccos; Cranberry. In season September to October.
+- [Lamb's lettuce](https://eaten676.github.io/foragetheworld/uk/plants/lambslettuce/): Valerianella locusta; Lamb's lettuce, Corn salad. In season January to December.
+- [Mountain sorrel](https://eaten676.github.io/foragetheworld/uk/plants/mountainsorrel/): Oxyria digyna; Mountain sorrel. In season June to August.
+- [Beach rose](https://eaten676.github.io/foragetheworld/uk/plants/rugosa/): Rosa rugosa; Japanese rose. In season August to October.
+- [Spruce tips](https://eaten676.github.io/foragetheworld/uk/plants/spruce/): Picea abies; Spruce tips. In season May to June.
+- [Stone bramble](https://eaten676.github.io/foragetheworld/uk/plants/stonebramble/): Rubus saxatilis; Stone bramble. In season July to August.
+- [Sweet woodruff](https://eaten676.github.io/foragetheworld/uk/plants/woodruff/): Galium odoratum; Sweet woodruff. In season April to May.
 
 ## Dishes
 
@@ -172,3 +181,6 @@ Seasons and ranges are approximate. Every plant should be confirmed with an expe
 - [Wood blewits with garlic](https://eaten676.github.io/foragetheworld/uk/dishes/wood-blewits-with-garlic/): Blewits fried with garlic and parsley on toast.
 - [Knotweed crumble](https://eaten676.github.io/foragetheworld/uk/dishes/knotweed-crumble/): Young knotweed stems under an oat crumble, like rhubarb.
 - [Gooseberry and sweet cicely fool](https://eaten676.github.io/foragetheworld/uk/dishes/gooseberry-and-sweet-cicely-fool/): Gooseberries stewed with sweet cicely and folded into cream.
+- [Blackcurrant cordial](https://eaten676.github.io/foragetheworld/uk/dishes/blackcurrant-cordial/): Wild blackcurrants simmered with sugar, strained and bottled.
+- [Woodruff May wine](https://eaten676.github.io/foragetheworld/uk/dishes/woodruff-may-wine/): Wilted woodruff sprigs steeped in white wine.
+- [Cranberry sauce](https://eaten676.github.io/foragetheworld/uk/dishes/cranberry-sauce/): Wild cranberries simmered with sugar and orange zest.
